@@ -1,4 +1,4 @@
-const baseURL = "https://flavorflux-backend.onrender.com";
+const baseURL = "https://flavorflux-backend-u1rw.onrender.com";
 
 const fetchOptions = (method, body = null) => ({
   method,
