@@ -9,7 +9,7 @@ import { runValidation } from "@/utils/formUtils";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
-const Login = () => {
+const Authorization = () => {
   const [checked, setChecked] = useState(false);
   const { form, status, runFlow } = useAuthFormState({
     username: "",
@@ -209,4 +209,4 @@ const Login = () => {
   );
 };
 
-export default Login;
+export default Authorization;

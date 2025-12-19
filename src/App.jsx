@@ -6,7 +6,7 @@ import {
   createRoutesFromElements,
 } from "react-router-dom";
 import "./App.css";
-import Login from "./pages/auth/Login";
+import Authorization from "./pages/auth/Authorization";
 import Signup from "./pages/auth/Signup";
 import ForgotPassword from "./pages/auth/ForgotPassword";
 import ResetPassword from "./pages/auth/ResetPassword";
@@ -21,7 +21,7 @@ import Home from "./pages/auth/Home";
 const App = () => {
   const router = createBrowserRouter([
     { path: "/", element: <Home /> },
-    { path: "login", element: <Login /> },
+    { path: "login", element: <Authorization /> },
     { path: "signup", element: <Signup /> },
     { path: "forgot-password", element: <ForgotPassword /> },
     { path: "reset-password/:token", element: <ResetPassword /> },
